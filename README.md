@@ -21,7 +21,7 @@ I take messy operational data — delivery challans, stock ledgers, purchase ord
 
 **Currently:** freelancing on Excel / Power Query reconciliation and analytics work, and open to Business Analyst roles in operations, manufacturing, ERP and data.
 
-**Short on time? Start here:** [Inventory Reconciliation](https://github.com/tanmaymandal0207-cmyk/inventory-reconciliation) (11 years of real challans tied out with an audit register) · [SQL Business Problems → Start here](https://github.com/tanmaymandal0207-cmyk/sql-business-problems#start-here) (five case studies, problem → SQL → validation) · [Commercial Intelligence Dashboard](https://github.com/tanmaymandal0207-cmyk/Commercial-Intelligence-Dashboard) (Power BI, 30 DAX measures)
+**Short on time? Start here:** [Inventory Reconciliation](https://github.com/tanmaymandal0207-cmyk/inventory-reconciliation) (11 years of real challans tied out with an audit register) · [SQL Business Problems → Start here](https://github.com/tanmaymandal0207-cmyk/sql-business-problems#start-here) (five case studies, problem → SQL → validation) · [Commercial Intelligence Dashboard](https://github.com/tanmaymandal0207-cmyk/Commercial-Intelligence-Dashboard) (Power BI, 30 DAX measures) · [Sewing Floor Dashboard](https://github.com/tanmaymandal0207-cmyk/sewing-floor-dashboard) (Power BI production view, built from a real sewing report)
 
 ---
 
